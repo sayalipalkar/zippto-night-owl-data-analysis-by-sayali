@@ -1,0 +1,14 @@
+check,rows
+Raw rows,340249
+Rows stamped UTC (converted to IST),102224
+Rows with a non-standard city spelling,102359
+Distinct city spellings before,13
+Distinct city spellings after,4
+Duplicate rows removed,3702
+Rows after de-duplication,336547
+Test rows excluded (after de-dup),900
+"Refund rows, netted onto original order",10005
+Cancelled rows excluded,8661
+Clean delivered orders,316981
+Night orders (IST) on clean data,29343
+Night orders if UTC were NOT converted,27289
