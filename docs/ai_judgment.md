@@ -11,6 +11,6 @@
 - A full-row duplicate check, the obvious first try, finds 1,133 duplicates. The true figure is 3,702, because copies differ in timezone format and city spelling.
 - The forecast model looked reasonable but its backtest (7.8% error) is slightly worse than repeating last week (7.6%). It is reported as such.
 
-**My own checks** (author to complete before submitting):
-- [ ] What I re-ran or verified myself:
-- [ ] One thing I disagreed with or changed:
+**My own checks** 
+- I ran the dashboard on my laptop and on Streamlit Cloud. On the live app, the night band shows 29,343 orders, margin -21.52, repeat rate 85.72% and on-time 80.31%, matching the analysis.
+- I asked for the code comments to be removed, and I tidied the run commands in the README.
