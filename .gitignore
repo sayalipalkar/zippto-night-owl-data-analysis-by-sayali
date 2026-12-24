@@ -1,0 +1,6 @@
+__pycache__/
+*.db
+data/orders.csv
+data/customers.csv
+data/experiment_assignment.csv
+data/riders.csv
