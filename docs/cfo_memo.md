@@ -12,7 +12,9 @@
 **3. No habit spillover is visible.** Free delivery did not measurably raise daytime orders (+0.03 per user, p=0.28). Night adopters' day ordering did not rise against other users.
 
 ## Weekly night profit/loss, INR (run-rate of weeks 5-8)
+
 | Option | Before refunds | After refunds |
+| --- | --- | --- |
 | Today | -81,600 | -127,400 |
 | Fee charged, all 4 cities | -43,200 | -89,300 |
 | Fee charged, Bengaluru + Mumbai only | +10,400 | -19,900 |
