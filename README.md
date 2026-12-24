@@ -12,9 +12,7 @@
 ```bash
 pip install -r requirements-analysis.txt
 streamlit run app.py
-
-
-python run_pipeline.py        # cleaning + 12 questions + unit economics
+python run_pipeline.py        
 python analysis/experiment.py
 python analysis/scenarios.py
 python analysis/bonus.py
