@@ -6,7 +6,7 @@
 - CFO memo: [docs/cfo_memo.pdf](docs/cfo_memo.pdf)
 - Answer table with queries: [results/answers.md](results/answers.md)
 - AI judgment: [docs/ai_judgment.md](docs/ai_judgment.md)
-- Live dashboard: _add your Streamlit link here_
+- Live dashboard: https://zippto-night-owl-sayali.streamlit.app
 
 ## Run it
 ```bash
